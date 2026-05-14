@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tourism</title>
+
+        <style>
+            * {
+                margin: 0px;
+                padding: 0px;
+                box-sizing: border-box;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+            }
+
+            body{
+                background-color: #f2f3f2;
+            }
+            
+            header{
+                background:#008080;
+                color: white;
+                padding: 20px;
+                text-align: center;
+            }
+
+            nav{
+                background: #006666;
+                display: flex;
+                justify-content: center;
+                gap: 200px;
+                padding: 20px;
+
+            }
+
+            nav a{
+                color: whitesmoke;
+                text-decoration: none;
+                font-weight: bold;
+            }
+
+            nav a:hover{
+                text-decoration:underline;
+            }
+
+            /*hero section*/
+            .hero{
+                background: url("url.jpg" ) no-repeat center/cover;
+                height: 200px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                color: whitesmoke;
+                font-size: 2em;
+                font-weight: bold;
+            }
+
+            /*tourism places*/
+            .container{
+                padding: 20px;
+            }
+
+            .destinations{
+                display: flex;
+                gap: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .card{
+                background: white;
+                width: 300px;
+                border-radius: 10px;
+                overflow: hidden;
+                box-shadow: 0px 4px 8px rgda(0,0,0,0.2);
+                display: flex;
+                flex-direction: column;
+            }
+
+            .card :hover{
+                transform: scale(1.05);
+            }
+
+            .card img{
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+                transition: transform 0.5s, opacity 0.5s ;
+            }
+
+            /*image transition effect*/
+            .card img:hover{
+                transform: scale(1.1);
+                opacity: 0.8;
+            }
+
+            .card-content{
+                padding: 15px;
+                flex: 1;
+            }
+
+            .card h3{
+                margin-bottom: 10px;
+            }
+
+            .card p{
+                font-size: 14px;
+                color: #555;
+            }
+
+            /*footer side*/
+            footer{
+                background: #008080;
+                color: white;
+                text-align: center;
+                padding: 15px;
+                margin-top: 20px;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Navigate Uganda</h1>
+            <p>Your guide to the amazing destinations</p>
+        </header>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Destinations</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <section class="hero">
+            Discover Beautiful Places
+        </section>
+
+        <!--Tourism Cards-->
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 20px;">Top Destinations</h2>
+
+            <div class="destinations">
+                <div class="card">
+                    <img src="beaches.jpeg" alt="beaches" width="300" height="200">
+                    <div class="card-content">
+                        <h3>Beach Paradise</h3>
+                        <p>Relax on the most beautiful beaches with crystal clear water and golden sand.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="mountains.jpeg" alt="Mountains" width="300" height="200">
+                    <div class="card-content">
+                        <h3>Mountain Adventures</h3>
+                        <p>Experience breathtaking views and thrilling hikes in scenic mountains.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="city.jpeg" alt="City" width="300" height="200">
+                    <div class="card-content">
+                        <h3>City Tours</h3>
+                        <p>Explore vibrant cities full of culture,food, and excitingattractions.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <footer>
+            <p>Contact us on: 0394257680, 0080056567</p>
+            <p>&copy; 2026 Tourism Website | All rights reserved</p>
+        </footer>
+    </body>
+</html>
